@@ -13,6 +13,7 @@ A reference for finding free women's sports data using ESPN's API. Keep in mind 
 | Sport | League | Teams | Athletes | Updated |
 | --- | --- | --- | --- | --- |
 | Soccer | [English Women's Super League](soccer/eng.w.1/README.md) | 14 | 437 | 2026-12-03 |
+|  | [Mexican Liga BBVA MX Femenil](soccer/mex.w.1/README.md) | 18 | 518 | 2026-12-03 |
 |  | [UEFA Women's Champions League](soccer/uefa.wchampions/README.md) | 18 | 1758 | 2026-12-03 |
 |  | [NWSL](soccer/usa.nwsl/README.md) | 16 | 483 | 2026-12-03 |
 <!-- leagues:end -->
