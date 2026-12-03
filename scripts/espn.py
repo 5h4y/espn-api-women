@@ -24,6 +24,11 @@ def league_url(sport, league):
     """e.g. league_url('soccer', 'usa.nwsl') -> .../sports/soccer/leagues/usa.nwsl"""
     return f"{BASE}/{sport}/leagues/{league}"
 
+def season_url(lg_url, season=None):
+    """Scope a league URL to one season. Without a season, ESPN's flat league
+    path returns whatever it returns (possibly historical franchises), so
+    pass a season whenever you can."""
+    return f"{lg_url}/seasons/{season}" if season else lg_url
 
 def fetch(url, params=None):
     r = session.get(url.replace("http://", "https://"), params=params, timeout=15)
