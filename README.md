@@ -8,6 +8,10 @@ A reference for finding free women's sports data using ESPN's API. Keep in mind 
 
 
 <!-- leagues:start -->
+**Last updated:** 2026-12-03
 
-
+| Sport | League | Teams | Athletes | Updated |
+| --- | --- | --- | --- | --- |
+| Soccer | [UEFA Women's Champions League](soccer/uefa.wchampions/README.md) | 18 | 1758 | 2026-12-03 |
+|  | [NWSL](soccer/usa.nwsl/README.md) | 16 | 483 | 2026-12-03 |
 <!-- leagues:end -->
