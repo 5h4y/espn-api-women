@@ -41,6 +41,8 @@ def build(sport, league):
     meta = load_meta(data_dir)
 
     lg = espn.league_url(sport, league)
+    season = meta.get("season")
+    scope = espn.season_url(lg, season)
     scoreboard = f"https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/scoreboard"
     title = meta.get("name") or league
     counts = Counter(a["team_id"] for a in athletes)
@@ -51,7 +53,7 @@ def build(sport, league):
         "",
         "",
         f"**Last updated:** {meta.get('updated', 'unknown')}  ",
-        f"**Teams:** {len(teams)} | **Athletes:** {len(athletes)}",
+        f"**Teams:** {len(teams)} | **Athletes:** {len(athletes)}" + (f" | **Season:** {season}" if season else ""),
         "",
         "Data files: [`teams.csv`](data/teams.csv), [`athletes.csv`](data/athletes.csv)",
         "",
