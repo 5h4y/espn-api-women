@@ -22,5 +22,6 @@ A reference for finding free women's sports data using ESPN's API. Keep in mind 
 |  | [FIFA Women's World Cup](soccer/fifa.wwc/README.md) | 32 | 946 | 2026-12-03 |
 |  | [Mexican Liga BBVA MX Femenil](soccer/mex.w.1/README.md) | 18 | 518 | 2026-12-03 |
 |  | [UEFA Women's Champions League](soccer/uefa.wchampions/README.md) | 18 | 1758 | 2026-12-03 |
+|  | [UEFA Women's European Championship](soccer/uefa.weuro/README.md) | 16 | 476 | 2026-12-04 |
 |  | [NWSL](soccer/usa.nwsl/README.md) | 16 | 483 | 2026-12-03 |
 <!-- leagues:end -->
