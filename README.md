@@ -8,12 +8,13 @@ A reference for finding free women's sports data using ESPN's API. Keep in mind 
 
 
 <!-- leagues:start -->
-**Last updated:** 2026-12-03
+**Last updated:** 2026-12-04
 
 | Sport | League | Teams | Athletes | Updated |
 | --- | --- | --- | --- | --- |
 | Basketball | [Women's National Basketball Association](basketball/wnba/README.md) | 15 | 207 | 2026-12-03 |
 | Soccer | [English Women's Super League](soccer/eng.w.1/README.md) | 14 | 437 | 2026-12-03 |
+|  | [Women's Olympic Soccer Tournament](soccer/fifa.w.olympics/README.md) | 12 | 254 | 2026-12-04 |
 |  | [FIFA Women's World Cup](soccer/fifa.wwc/README.md) | 32 | 946 | 2026-12-03 |
 |  | [Mexican Liga BBVA MX Femenil](soccer/mex.w.1/README.md) | 18 | 518 | 2026-12-03 |
 |  | [UEFA Women's Champions League](soccer/uefa.wchampions/README.md) | 18 | 1758 | 2026-12-03 |
