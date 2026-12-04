@@ -13,7 +13,8 @@ A reference for finding free women's sports data using ESPN's API. Keep in mind 
 | Sport | League | Teams | Athletes | Updated |
 | --- | --- | --- | --- | --- |
 | Basketball | [Women's National Basketball Association](basketball/wnba/README.md) | 15 | 207 | 2026-12-03 |
-| Soccer | [Australian A-League Women](soccer/aus.w.1/README.md) | 11 | 370 | 2026-12-04 |
+| Soccer | [AFC Women's Asian Cup](soccer/afc.w.asian.cup/README.md) | 12 | 309 | 2026-12-04 |
+|  | [Australian A-League Women](soccer/aus.w.1/README.md) | 11 | 370 | 2026-12-04 |
 |  | [Women's Africa Cup of Nations](soccer/caf.w.nations/README.md) | 16 | 449 | 2026-12-04 |
 |  | [English Women's Super League](soccer/eng.w.1/README.md) | 14 | 437 | 2026-12-03 |
 |  | [Women's Olympic Soccer Tournament](soccer/fifa.w.olympics/README.md) | 12 | 254 | 2026-12-04 |
